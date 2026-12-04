@@ -12,6 +12,8 @@ Flat prices, facts and neighbourhoods for Warsaw's 18 districts (dzielnice), as 
 | [`data/flat-prices-by-year.csv`](data/flat-prices-by-year.csv) | Median price per m² per calendar year since 2022 (the latest year is partial) | RCN, GUGiK | CC BY 4.0, credit GUGiK / RCN |
 | [`data/districts.csv`](data/districts.csv) | Area, population, density, green share, counts of cafés, restaurants, bars, shops, schools, playgrounds, stops and stations, and 0–100 scores (green, nightlife, food, transit, quiet, family, shopping) | OpenStreetMap; population from Wikidata | ODbL 1.0 |
 | [`data/neighbourhoods.csv`](data/neighbourhoods.csv) | 217 neighbourhoods (osiedla) and the district each is in | OpenStreetMap | ODbL 1.0 |
+| [`data/districts.geojson`](data/districts.geojson) | The 18 district boundaries (simplified), with OSM relation, Wikidata id and population | OpenStreetMap; population from Wikidata | ODbL 1.0 |
+| [`data/neighbourhoods.geojson`](data/neighbourhoods.geojson) | The 217 neighbourhood boundaries (simplified), each with its district | OpenStreetMap | ODbL 1.0 |
 | [`data/meta.json`](data/meta.json) | Retrieval date, the sales window, the filters and how each figure is counted | | |
 
 ## How the prices are counted
@@ -29,7 +31,7 @@ Headline: the city median is 15,761 zł/m², up 5.4% over 12 months. Żoliborz (
 ## Licence
 
 Price tables: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The source data is free public data from GUGiK (Prawo geodezyjne i kartograficzne, art. 40a–40b); credit "GUGiK / RCN".
-District counts, scores and neighbourhoods: derived from OpenStreetMap, © OpenStreetMap contributors, under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Population figures from Wikidata (CC0).
+District counts, scores, neighbourhoods and both boundary files: derived from OpenStreetMap, © OpenStreetMap contributors, under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Population figures from Wikidata (CC0).
 `build.py`: MIT.
 
 Corrections and questions: open an issue, or write to hey@hapstown.com.

@@ -61,6 +61,11 @@ write("districts.csv", ["district_id", "district", "wikidata", "osm_relation", "
 oss = sorted((f["properties"]["name"], f["properties"]["district"]) for f in load("osiedla.geojson")["features"])
 write("neighbourhoods.csv", ["neighbourhood", "district_id", "district"], [[n, d, names.get(d, d)] for n, d in oss])
 
+# 5. Boundaries (OSM), as published on the site (simplified)
+import shutil
+for name in ("districts.geojson", "neighbourhoods.geojson"):
+    shutil.copyfile(SRC / ("osiedla.geojson" if name.startswith("neighbourhoods") else name), OUT / name)
+
 meta = {"prices_retrieved": prices["retrieved"], "prices_window": prices["window"], "prices_filters": prices["filters"],
         "prices_unit": prices["unit"], "yearly_note": prices["yearly_note"], "district_notes": stats["notes"]}
 (OUT / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n")

@@ -4,7 +4,7 @@ This repository holds data under two licences, by file:
   Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
   Attribution: Hapstown (https://warsaw.hapstown.com), source data GUGiK / Rejestr Cen Nieruchomości.
 
-- data/districts.csv, data/neighbourhoods.csv:
+- data/districts.csv, data/neighbourhoods.csv, data/districts.geojson, data/neighbourhoods.geojson:
   Open Database License 1.0 (ODbL), https://opendatacommons.org/licenses/odbl/1-0/
   © OpenStreetMap contributors. Population figures from Wikidata (CC0).
 
