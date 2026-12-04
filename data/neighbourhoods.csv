@@ -1,0 +1,218 @@
+neighbourhood,district_id,district
+Aleksandrów,wawer,Wawer
+Anin,wawer,Wawer
+Annopol,bialoleka,Białołęka
+Augustówka,mokotow,Mokotów
+Bemowo-Lotnisko,bemowo,Bemowo
+Białołęka Dworska,bialoleka,Białołęka
+Boernerowo,bemowo,Bemowo
+Brzeziny,bielany,Bielany
+Bródno,targowek,Targówek
+Bródno-Podgrodzie,targowek,Targówek
+Buchnik,bialoleka,Białołęka
+Błonia Wilanowskie,wilanow,Wilanów
+Centrum,srodmiescie,Śródmieście
+Chomiczówka,bielany,Bielany
+Choszczówka,bialoleka,Białołęka
+Chrzanów,bemowo,Bemowo
+Czechowice,ursus,Ursus
+Czerniaków,mokotow,Mokotów
+Czyste,wola,Wola
+Dawidy Poduchowne,ursynow,Ursynów
+Dawidy Zwykłe,ursynow,Ursynów
+Dąbrówka,ursynow,Ursynów
+Dąbrówka Szlachecka,bialoleka,Białołęka
+Elsnerów,targowek,Targówek
+Falenica,wawer,Wawer
+Filtry,ochota,Ochota
+Fort Bema,bemowo,Bemowo
+Fort Radiowo,bemowo,Bemowo
+Fosa Wolicka,mokotow,Mokotów
+Gocław,praga-poludnie,Praga-Południe
+Gocławek,praga-poludnie,Praga-Południe
+Gorzkiewki,wlochy,Włochy
+Gołąbki,ursus,Ursus
+Grabów,ursynow,Ursynów
+Grabówek,ursynow,Ursynów
+Grochów,praga-poludnie,Praga-Południe
+Grochów-Centrum,praga-poludnie,Praga-Południe
+Grochów-Kinowa,praga-poludnie,Praga-Południe
+Grochów-Południowy,praga-poludnie,Praga-Południe
+Grochów-Północny,praga-poludnie,Praga-Południe
+Grodzisk,bialoleka,Białołęka
+Groszówka,wesola,Wesoła
+Groty,bemowo,Bemowo
+Górce,bemowo,Bemowo
+Henryków,bialoleka,Białołęka
+Huta,bielany,Bielany
+Imielin,ursynow,Ursynów
+Janówek,ursynow,Ursynów
+Jary,ursynow,Ursynów
+Jelonki,bemowo,Bemowo
+Jelonki Południowe,bemowo,Bemowo
+Jelonki Północne,bemowo,Bemowo
+Jeziorki Polskie,ursynow,Ursynów
+Jeziorki Południowe,ursynow,Ursynów
+Jeziorki Północne,ursynow,Ursynów
+Kabaty,ursynow,Ursynów
+Kamionek,praga-poludnie,Praga-Południe
+Karolin,bemowo,Bemowo
+Kawęczyn-Wygoda,rembertow,Rembertów
+Kobiałka,bialoleka,Białołęka
+Koszyki,srodmiescie,Śródmieście
+Koło,wola,Wola
+Krasnowola,ursynow,Ursynów
+Krucza,srodmiescie,Śródmieście
+Ksawerów,mokotow,Mokotów
+Kępa Tarchomińska,bialoleka,Białołęka
+Kępa Zawadowska,wilanow,Wilanów
+Las,wawer,Wawer
+Las Bielański,bielany,Bielany
+Lotnisko,bemowo,Bemowo
+Ludwinów,ursynow,Ursynów
+Marymont,bielany,Bielany
+Marymont Stary,bielany,Bielany
+Marymont-Kaskada,bielany,Bielany
+Marymont-Potok,zoliborz,Żoliborz
+Marymont-Ruda,bielany,Bielany
+Marysin Wawerski,wawer,Wawer
+Marysin Wawerski Północny,wawer,Wawer
+Miedzeszyn,wawer,Wawer
+Mirów,wola,Wola
+Międzylesie,wawer,Wawer
+Moczydło,ursynow,Ursynów
+Muranów,srodmiescie,Śródmieście
+Młociny,bielany,Bielany
+Młynów,wola,Wola
+Młynów I,wola,Wola
+Młynów II,wola,Wola
+Młynów IV,wola,Wola
+Młynów V,wola,Wola
+Na Skraju,ursynow,Ursynów
+Na Wyraju,bemowo,Bemowo
+Nadwiśle,wawer,Wawer
+Natolin,ursynow,Ursynów
+Niedźwiadek,ursus,Ursus
+Nowa Praga,praga-polnoc,Praga-Północ
+Nowe Górce,bemowo,Bemowo
+Nowe Jeziorki,ursynow,Ursynów
+Nowe Miasto,srodmiescie,Śródmieście
+Nowe Włochy,wlochy,Włochy
+Nowodwory,bialoleka,Białołęka
+Nowolipki,wola,Wola
+Nowy Mokotów,mokotow,Mokotów
+Nowy Rembertów,rembertow,Rembertów
+Nowy Służewiec,wlochy,Włochy
+Odolany,wola,Wola
+Okęcie,wlochy,Włochy
+Oleandrów,srodmiescie,Śródmieście
+Olszynka Grochowska,praga-poludnie,Praga-Południe
+Opacz Wielka,wlochy,Włochy
+Opacz-Parcela,wlochy,Włochy
+Osiedle Etap,ursynow,Ursynów
+Osiedle Pod Dębami,wawer,Wawer
+Osiedle Sadyba,mokotow,Mokotów
+Osiedle Siekierki,mokotow,Mokotów
+Osiedle Służewiec Południowy,mokotow,Mokotów
+Osiedle Wierzbno,mokotow,Mokotów
+Paluch,wlochy,Włochy
+Pelcowizna,praga-polnoc,Praga-Północ
+Piaski,bielany,Bielany
+Piekiełko,bialoleka,Białołęka
+Plac Wojska Polskiego,wesola,Wesoła
+Placówka,bielany,Bielany
+Pocisk,rembertow,Rembertów
+Powiśle,srodmiescie,Śródmieście
+Powiśle-Skarpa,srodmiescie,Śródmieście
+Powiśle-Solec,srodmiescie,Śródmieście
+Powsin,wilanow,Wilanów
+Powsinek,wilanow,Wilanów
+Powązki,wola,Wola
+Przyczółek Grochowski,praga-poludnie,Praga-Południe
+Pyry,ursynow,Ursynów
+Radiowo,bielany,Bielany
+Radość,wawer,Wawer
+Rakowiec,ochota,Ochota
+Raków,wlochy,Włochy
+Ruda,bielany,Bielany
+Sadul,wawer,Wawer
+Sady Żoliborskie,zoliborz,Żoliborz
+Sadyba,mokotow,Mokotów
+Salomea,wlochy,Włochy
+Saska Kępa,praga-poludnie,Praga-Południe
+Siekierki,mokotow,Mokotów
+Sielce,mokotow,Mokotów
+Skarpa Powsińska,ursynow,Ursynów
+Skorosze,ursus,Ursus
+Solec,srodmiescie,Śródmieście
+Stara Miłosna,wesola,Wesoła
+Stara Ochota,ochota,Ochota
+Stara Praga,praga-polnoc,Praga-Północ
+Stare Bielany,bielany,Bielany
+Stare Miasto,srodmiescie,Śródmieście
+Stare Włochy,wlochy,Włochy
+Stare Świdry,bialoleka,Białołęka
+Staromiejskie,srodmiescie,Śródmieście
+Stary Imielin,ursynow,Ursynów
+Stary Mokotów,mokotow,Mokotów
+Stary Rembertów,rembertow,Rembertów
+Stary Rembertów - Kolonia,rembertow,Rembertów
+Stary Służew,ursynow,Ursynów
+Stary Żoliborz,zoliborz,Żoliborz
+Stegny,mokotow,Mokotów
+Stokłosy,ursynow,Ursynów
+Szamocin,bialoleka,Białołęka
+Szamoty,ursus,Ursus
+Szczęśliwice,ochota,Ochota
+Szmulowizna,praga-polnoc,Praga-Północ
+Słodowiec,bielany,Bielany
+Służew,mokotow,Mokotów
+Służewiec,mokotow,Mokotów
+Tarchomin,bialoleka,Białołęka
+Targówek Fabryczny,targowek,Targówek
+Targówek Mieszkaniowy,targowek,Targówek
+"Teren Wydzielony Rezerwat ""Las Kabacki""",ursynow,Ursynów
+Ujazdów,srodmiescie,Śródmieście
+Ulrychów,wola,Wola
+Ursynów Centrum,ursynow,Ursynów
+Ursynów Północny,ursynow,Ursynów
+Utrata,targowek,Targówek
+Wawer,wawer,Wawer
+Wawrzyszew,bielany,Bielany
+Wesoła-Centrum,wesola,Wesoła
+Wierzbno,mokotow,Mokotów
+Wiktoryn,wlochy,Włochy
+Wilanów Królewski,wilanow,Wilanów
+Wilanów Niski,wilanow,Wilanów
+Wilanów Wysoki,wilanow,Wilanów
+Winnica,bialoleka,Białołęka
+Wola Grzybowska,wesola,Wesoła
+Wolica,ursynow,Ursynów
+Wolica Południowa,ursynow,Ursynów
+Wolica Północna,ursynow,Ursynów
+Wrzeciono,bielany,Bielany
+Wyczółki,ursynow,Ursynów
+Wyględów,mokotow,Mokotów
+Wysoki Ursynów,ursynow,Ursynów
+Wyżyny-Południe,ursynow,Ursynów
+Wyżyny-Wschód,ursynow,Ursynów
+Wyżyny-Zachód,ursynow,Ursynów
+Wyżyny-Środek,ursynow,Ursynów
+Wólka Węglowa,bielany,Bielany
+Wólka Węglowa - Placówka,bielany,Bielany
+Zacisze,targowek,Targówek
+Zatrasie,zoliborz,Żoliborz
+Zawady,wilanow,Wilanów
+Załuski,wlochy,Włochy
+Zbarż,wlochy,Włochy
+Zerzeń,wawer,Wawer
+Zgorzała nad Jeziorem,ursynow,Ursynów
+Zielona-Grzybowa,wesola,Wesoła
+Zielony Ursynów,ursynow,Ursynów
+Łęczyca,ursynow,Ursynów
+Śródmieście Południowe,srodmiescie,Śródmieście
+Śródmieście Północne,srodmiescie,Śródmieście
+Żelazna Brama,srodmiescie,Śródmieście
+Żerań,bialoleka,Białołęka
+Żerań Wschodni,bialoleka,Białołęka
+Żoliborz Przemysłowy,zoliborz,Żoliborz

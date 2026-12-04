@@ -1,0 +1,13 @@
+This repository holds data under two licences, by file:
+
+- data/flat-prices-by-district.csv, data/flat-prices-by-year.csv, data/meta.json:
+  Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+  Attribution: Hapstown (https://warsaw.hapstown.com), source data GUGiK / Rejestr Cen Nieruchomości.
+
+- data/districts.csv, data/neighbourhoods.csv:
+  Open Database License 1.0 (ODbL), https://opendatacommons.org/licenses/odbl/1-0/
+  © OpenStreetMap contributors. Population figures from Wikidata (CC0).
+
+- build.py: MIT License. Copyright (c) 2026 Max Zeshut. Permission is hereby granted, free of charge, to any person
+  obtaining a copy of this software, to deal in it without restriction, provided this notice is kept. THE SOFTWARE
+  IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.

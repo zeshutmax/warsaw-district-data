@@ -1,0 +1,17 @@
+{
+  "prices_retrieved": "2026-11-02",
+  "prices_window": {
+    "from": "2024-08-05",
+    "to": "2026-08-04",
+    "months": 24
+  },
+  "prices_filters": "residential units (LOK_FUNKCJA=mieszkalna), free-market transactions (wolnyRynek), full share 1/1, 10-400 m2, 2000-150000 PLN/m2, deduplicated",
+  "prices_unit": "PLN per m2 of usable floor area (LOK_CENA_BRUTTO / LOK_POW_UZYT), gross",
+  "yearly_note": "calendar-year medians from all cleaned records since 2022-01-01 (DOK_DATA = notarial deed date); the latest year is partial; RCN completeness may vary by year",
+  "district_notes": {
+    "counts": "point-in-polygon counts of OSM features in the district (ways/relations by their centre); tram_stops/bus_stops count stop points (one per platform/direction)",
+    "scores": "area-weighted mean of the H3 hex scores (0-100) of the district's hexes",
+    "card": "relative 0-100 among the 18 districts (min-max): vibe = mean(food, nightlife, shopping) scores; green, night (nightlife), family scores; price = median PLN/m2 from RCN (100 = most expensive)",
+    "ranks": "1 = highest value among the 18 districts"
+  }
+}
